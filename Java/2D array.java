@@ -1,0 +1,68 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        // input rows and columns
+        System.out.print("Enter number of rows: ");
+        int rows = sc.nextInt();
+
+        System.out.print("Enter number of columns: ");
+        int cols = sc.nextInt();
+
+        int[][] arr = new int[rows][cols];
+
+        System.out.println("Enter elements of 2D array:");
+
+        // Input
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                arr[i][j] = sc.nextInt();
+            }
+        }
+
+        // Output
+        System.out.println("Your 2D Array is:");
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                System.out.print(arr[i][j] + " ");
+            }
+            System.out.println();
+        }
+
+        // -------- Find Maximum Element --------
+        int maximum = arr[0][0];
+
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                if (arr[i][j] > maximum) {
+                    maximum = arr[i][j];
+                }
+            }
+        }
+
+        System.out.println("Maximum value is: " + maximum);
+
+        // -------- Linear Search in 2D Array --------
+        System.out.print("Enter element to search: ");
+        int target = sc.nextInt();
+
+        boolean found = false;
+
+        for (int i = 0; i < rows; i++) {
+            for (int j = 0; j < cols; j++) {
+                if (arr[i][j] == target) {
+                    System.out.println("Element found at position: (" + i + ", " + j + ")");
+                    found = true;
+                }
+            }
+        }
+
+        if (!found) {
+            System.out.println("Element not found in the array");
+        }
+
+        sc.close();
+    }
+}

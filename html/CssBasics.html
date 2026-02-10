@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=3.0">
+    <title>CSS Basic</title>
+    <style> h2{
+        color:yellow;
+        font-size: large;
+        font-family: Arial, Helvetica,sans-serif;
+        background-color: gray;
+        text-align: center;
+    }
+    .c1{
+        color:teal;
+    }
+    #paral{
+        color:blue;
+    }
+    a[href="https://ums.lpu.in/lpuums/"]{
+        color:brown;
+    }
+    a:hover{
+        color:aquamarine;
+    }
+    div > p{color:brown}
+    div + h3{color:green}
+    div ~ p{color:brown}
+    p:first-child{
+        background-color: red;
+        color: black;
+    }
+
+    p:last-child{
+        color:green;
+    }
+    p:last-of-type{
+        color: blue;
+    }
+    p::first-letter{
+        color:goldenrod;
+    }
+        </style>
+        <link rel="stylesheet" href="/html/mystyle.css">
+</head>    
+<body>
+      <h1>CSS Basic Practice</h1>
+      <h1 style="color: blueviolet; font-family: Arial, Helvetica,sans-serif; background-color:black;">
+
+        This is Frontend Classes.
+      </h1>
+      <h2>
+        we are studying Css fundamental.
+      </h2>
+      <h3>
+        This is the part of unit 1
+      </h3>
+
+        <p class="c1"> This is paragraph 1.</p>
+        <p id="paral"> This is paragraph 2. </p>
+        <a href="https://ums.lpu.in/lpuums/">UMS Link</a>
+        <div>
+            <h2> This is heading2 inside div section</h2>
+            <p> This is para1 inside div section </p>
+            <p> This is para2 inside div section </p>
+            <section>
+                <p> This is para inside section tag</p>
+            </section>
+        </div>
+        
+        <h3> This is heading 2</h3>
+            <p> This is para1 inside div section </p>
+            <p> This is para2 inside div section </p>
+            <p> This is para3 inside div section </p>
+            <p> This is para4 inside div section </p>
+      </body>
+</html>
+/* viva question,,, Highest priority = (inline ,id, class, element, universal) */

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documet</title>
+</head>    
+<body>
+    <h1>Form Practice</h1>
+    <form action="/action.php" method="get" oninput="result.value = Number(a.value)+Number(b.value)">
+        <label for="uname">Enter Username:</label>
+        <input type="text" id="uname" name="username" size="60" maxlength="3" placeholder="Enter username">
+        <br>
+        <label for="uname">Enter Password:</label>
+        <input type="password" id="Password" name="Password">
+        <br>
+        <label for="uname">Enter Email:</label>
+        <input type="email" id="Email" name="Email" autofocus>
+        <br>
+        <p> Choose Course: </p>
+
+        <input type="radio" id="Btech" name="course" value="Btech">
+        <label for="Btech">Btech</label>
+
+        <input type="radio" id="MBA" name="course" value="MBA">
+        <label for="MBA">MBA</label>
+
+        <input type="radio" id="BCA" name="course" value="BCA">
+        <label for="BCA">BCA</label>
+        <br>
+        <p> Suggestion box: </p>
+        <input list="courses">
+        <datalist id="courses">
+            <option>btech</option>
+            <option>mba</option>
+            <option>bca</option>
+            <option>bsc</option>
+
+        </datalist>
+        <p> Addition of two numbers: </p>
+        <input type="number" name="a" id="a" value="0">
+        +
+        <input type="number" name="b" id="b" value="0">
+        =
+        <output name="result"></output>
+
+        <br>
+        <p> Choose Hobbies: </p>
+        <input type="radio" id="cricket" name="Hobbies" value="cricket">
+        <label for="cricket">cricket</label>
+
+        <input type="radio" id="chess" name="Hobbies" value="chess">
+        <label for="chess">chess</label>
+
+        <input type="checkbox" id="ludo" name="Hobbies" value="ludo">
+        <label for="ludo">ludo</label>
+        <br>
+            <p>Write review: </p>
+            <textarea name="review" id="review" rows="10" cols="50">write your review..</textarea>
+        <br> 
+            <input type="date" name="dateid" id="dateid">
+        <br>    
+            <input type="time" name="timeeid" id="timeeid">
+        <br>     
+            <input type="color" name="colorid" id="colorid">
+        <br>     
+            <input type="range" name="rangeid" id="rangeid" min="0" max="100">
+        <br>     
+            <input type="url" name="urlid" id="urlid" placeholder="Enter url">
+        <br>     
+           <input type="tel" name="telid" id="telid" placeholder="Enter phone number">
+        <br>
+           <input type="Search" name="Searchid" id="Searchid">  
+        <br>    
+           <input type="number" name="numberid" id="numberid" min="4" max="100">  
+        <br>
+        
+
+        <p>Choose state:</p>
+        <select name="state" id="state" size="2" multiple>
+            <option value="punjab">Punjab</option>
+            <option value="bihar" selected>Bihar</option>
+            <option value="kerala">Kerala</option>
+
+        </select>
+        <br>
+            <label for="myfile">select File:</label>
+            <br>
+            <input type="file" name="myfile" id="myfile" accept="application/pdf">
+
+        <br>
+        <input type="submit" name="submitbtn" id="submitbtn">
+        <input type="reset" name="resetbtn" id="resetbtn">
+        <input type="image" name="imagebtn" id="imagebtn" src="image\submit button.png" width="100">
+        <br>
+
+        </b>
+        
+
+
+    </form>
+</body>
+</html>
